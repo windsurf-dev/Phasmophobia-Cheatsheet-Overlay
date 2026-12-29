@@ -1,0 +1,75 @@
+[
+ {
+  "label": "Default",
+  "files": [
+   "footstep.wav"
+  ]
+ },
+ {
+  "label": "Asphalt / Concrete",
+  "files": [
+   "footstep_asphalt_2.wav",
+   "footstep_asphalt_3.wav"
+  ]
+ },
+ {
+  "label": "Carpet",
+  "files": [
+   "footstep_carpet_2.wav",
+   "footstep_carpet_3.wav"
+  ]
+ },
+ {
+  "label": "Gravel / Grass",
+  "files": [
+   "footstep_gravel.wav",
+   "footstep_gravel_2.wav"
+  ]
+ },
+ {
+  "label": "Wood",
+  "files": [
+   "footstep_wood_2.wav",
+   "footstep_wood_3.wav"
+  ]
+ },
+ {
+  "label": "Metal Stairs",
+  "files": [
+   "footstep_metal_stairs.wav",
+   "footstep_metal_stairs_2.wav",
+   "footstep_metal_stairs_3.wav"
+  ]
+ },
+ {
+  "label": "Squishy",
+  "files": [
+   "footstep_squishy.wav",
+   "footstep_squishy_2.wav",
+   "footstep_squishy_3.wav"
+  ]
+ },
+ {
+  "label": "Krampus",
+  "files": [
+   "footstep_krampus.wav",
+   "footstep_krampus_2.wav",
+   "footstep_krampus_3.wav"
+  ]
+ },
+ {
+  "label": "Forest Spirit",
+  "files": [
+   "footstep_forest_spirit.wav",
+   "footstep_forest_spirit_2.wav"
+  ]
+ },
+ {
+  "label": "Vinyl / Tile",
+  "files": [
+   "footstep_vinyl.wav",
+   "footstep_vinyl_2.wav",
+   "footstep_vinyl_3.wav"
+  ]
+ }
+]

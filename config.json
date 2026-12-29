@@ -9,18 +9,24 @@
       "f6",
       "f7"
     ],
-    "tap": "f8",
+    "tap": "l",
     "speed_filter": "f9",
     "los_filter": "f10",
     "smudge_timer": "f11",
     "cooldown_timer": "page up",
+    "hunt_timer": "pause",
+    "sound_timer": "scroll lock",
     "evidence_count": "page down",
     "reset": "end",
     "toggle_visible": "home",
     "edit_mode": "insert",
     "map_next": "",
-    "map_prev": ""
+    "map_prev": "",
+    "ghost_view": "delete",
+    "ghost_smaller": "-",
+    "ghost_bigger": "+"
   },
+  "ghost_view": "compact",
   "evidence_count": 0,
   "ghost_speed_percent": 100,
   "speed_tolerance": 0.1,
@@ -29,34 +35,57 @@
   "font_size": 13,
   "ghost_list_chars": 52,
   "detail_threshold": 8,
-  "selected_map": "tanglewood",
+  "selected_map": "nells",
   "panels": {
     "ghosts": {
-      "x": 20,
-      "y": 20,
-      "visible": true
+      "x": 12,
+      "y": 28,
+      "visible": true,
+      "scale": 0.9,
+      "w": 801,
+      "h": 470
     },
     "footsteps": {
       "x": 2039,
       "y": 20,
-      "visible": true
+      "visible": true,
+      "scale": 1.047,
+      "right": 20
     },
     "timers": {
       "x": 2039,
-      "y": 280,
-      "visible": true
+      "y": 291,
+      "visible": true,
+      "scale": 1.0,
+      "right": 33
     },
     "map": {
-      "x": 205,
-      "y": 654,
+      "x": 12,
+      "y": 860,
       "w": 921,
       "h": 552,
       "visible": true
     },
     "toolbar": {
-      "x": 890,
+      "x": 849,
       "y": 10,
       "visible": true
+    },
+    "controls": {
+      "x": 1051,
+      "y": 144,
+      "visible": true
+    },
+    "tells": {
+      "x": 953,
+      "y": 295,
+      "visible": false,
+      "scale": 1.25
     }
+  },
+  "timers_shown": {
+    "cooldown": false,
+    "hunt": false,
+    "sound": false
   }
 }
