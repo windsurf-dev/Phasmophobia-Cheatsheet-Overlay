@@ -1,0 +1,62 @@
+{
+  "hotkeys": {
+    "evidence": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7"
+    ],
+    "tap": "f8",
+    "speed_filter": "f9",
+    "los_filter": "f10",
+    "smudge_timer": "f11",
+    "cooldown_timer": "page up",
+    "evidence_count": "page down",
+    "reset": "end",
+    "toggle_visible": "home",
+    "edit_mode": "insert",
+    "map_next": "",
+    "map_prev": ""
+  },
+  "evidence_count": 0,
+  "ghost_speed_percent": 100,
+  "speed_tolerance": 0.1,
+  "opacity": 0.9,
+  "map_opacity": 0.95,
+  "font_size": 13,
+  "ghost_list_chars": 52,
+  "detail_threshold": 8,
+  "selected_map": "tanglewood",
+  "panels": {
+    "ghosts": {
+      "x": 20,
+      "y": 20,
+      "visible": true
+    },
+    "footsteps": {
+      "x": 2039,
+      "y": 20,
+      "visible": true
+    },
+    "timers": {
+      "x": 2039,
+      "y": 280,
+      "visible": true
+    },
+    "map": {
+      "x": 205,
+      "y": 654,
+      "w": 921,
+      "h": 552,
+      "visible": true
+    },
+    "toolbar": {
+      "x": 890,
+      "y": 10,
+      "visible": true
+    }
+  }
+}
